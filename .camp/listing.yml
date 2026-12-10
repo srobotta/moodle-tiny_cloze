@@ -1,0 +1,18 @@
+name: tiny_cloze
+summary: Make it easy for users to create cloze question types via the TinyMCE editor.
+description: |
+  Created collaboratively at MoodleMootDACH 23 Zurich.
+
+  A plugin for the Moodle Tiny editor to allow easier creation of Cloze questions see https://docs.moodle.org/en/Embedded_Answers_(Cloze)_question_type.
+  Inspired by the Atto Cloze editor https://docs.moodle.org/en/Cloze_editor_for_Atto.
+
+  In fall 2024 the cloze question editor plugin received the award for "Best Open-Source TinyMCE Plugin for Moodle"
+
+  See the <a href="https://www.tiny.cloud/blog/celebrating-moodle-innovation-tinymce-awards-winners-2024">blogpost at Tiny</a> for more details.
+labels:
+  - fully-free
+category: tiny
+links:
+  docs: https://github.com/srobotta/moodle-tiny_cloze
+  issues: https://github.com/srobotta/moodle-tiny_cloze/issues
+
